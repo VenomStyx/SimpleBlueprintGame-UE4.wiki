@@ -39,6 +39,8 @@ Allows the player to pickup items that can be referenced later in game. The exam
 
 ## Item Spawn Handler
 A game-mode component that's designed to handle item spawning. Place item spawners around your level with a defined item spawn class, then define how many of the item you want to spawn in the gm component. The component ensures all spawn requirements are spawned on begin play. 
+* Define Spawn Requirements
+* Place Spawners 
 
 ## Interactables
 Allows you to easily add interaction ability to your players and items. Uses components. 
